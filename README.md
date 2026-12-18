@@ -1,24 +1,44 @@
-# HackerRank C Solutions 💻🚀
+# HackerRank C solutions
 
-A structured and well-documented collection of my solutions to C programming challenges and algorithmic problems from HackerRank. This repository highlights my progress in mastering core programming concepts, memory management, and data structures using the C language.
+My solutions to the HackerRank C practice problems I worked through while
+learning C: input and output, arrays, pointers, strings, recursion, bitwise
+operations and loops.
 
-## Topics Covered 📋
-* **Arrays & Pointers:** 1D arrays, dynamic memory handling, array reversal, and pointer manipulation[cite: 13, 15].
-* **Control Flow:** Advanced loops (`for`, `while`), conditional logic, and switch statements[cite: 18].
-* **Functions & Recursion:** Modular programming, calculating the Nth term using recursion, and finding maximum values[cite: 17, 19].
-* **Bitwise Operations:** Bitwise logic optimization challenges[cite: 16].
-* **Strings:** String manipulation and string permutations.
+## What is in here
 
-## Repository Structure 📂
-Here are some of the key solutions included:
-* `Hello_World!_in_C.c` - Basic input/output syntax.
-* `Playing_With_Characters.c` - Working with chars, strings, and sentences.
-* `For_Loop_in_C.c`[cite: 18] - Conditional loops and number-to-word representation.
-* `Functions_in_C.c`[cite: 19] - Writing custom functions to find the maximum of multiple numbers.
-* `1D_Arrays_in_C.c`[cite: 13] & `Array_Reversal.c`[cite: 15] - Managing arrays and reversing elements.
-* `Bitwise_Operators.c`[cite: 16] - Logical bitwise calculations.
-* `Calculate_the_Nth_term.c`[cite: 17] - Recursive function implementation.
-* `Permutations_of_Strings.c` - Advanced string algorithm challenges.
+One file per problem, named after the problem.
 
----
-*Part of my continuous learning journey and professional software development portfolio.* 
+| File | Problem |
+| --- | --- |
+| `Hello_World!_in_C.c` | print a line of text |
+| `Playing_With_Characters.c` | read a character, a word and a full sentence |
+| `Sum_and_Difference_of_Two_Numbers.c` | sum and difference of two integers |
+| `Functions_in_C.c` | a function returning the largest of four numbers |
+| `For_Loop_in_C.c` | print numbers in a range, with one-digit numbers written as words |
+| `Sum_of_Digits_of_a_Five_Digit_Number.c` | sum the digits of a five-digit number |
+| `Printing_Pattern_Using_Loops.c` | print a numeric pattern with nested loops |
+| `1D_Arrays_in_C.c` | read an array and print it in reverse |
+| `Array_Reversal.c` | reverse an array in place |
+| `Students_Marks_Sum.c` | sum the marks in an array |
+| `Pointers_in_C.c` | update a value through a pointer |
+| `Bitwise_Operators.c` | largest AND, OR and XOR of two numbers below a limit |
+| `Calculate_the_Nth_term.c` | the nth term of a recursive series |
+| `Permutations_of_Strings.c` | next lexicographic permutation of strings |
+| `Sorting_Array_of_Strings.c` | sort strings with four different comparators |
+
+The four `.cpp` files are in `cpp/`. HackerRank lists those problems under its
+C++ track, so they are C++ and not C: `cpp/A_Very_Big_Sum.cpp`,
+`cpp/Simple_Array_Sum.cpp`, `cpp/Solve_Me_First.cpp`, `cpp/Time_Conversion.cpp`.
+
+## Running one
+
+Most files keep the `main()` that came with the problem on HackerRank, so they
+build and run on their own:
+
+    gcc For_Loop_in_C.c -o for_loop && ./for_loop
+    g++ cpp/Simple_Array_Sum.cpp -o array_sum && ./array_sum
+
+Three files have no `main()` of their own because HackerRank supplies it in the
+problem editor: `Permutations_of_Strings.c`, `Sorting_Array_of_Strings.c` and
+`Students_Marks_Sum.c`. They hold the function the problem asks for, so running
+them needs that wrapper added.
